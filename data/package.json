@@ -1,0 +1,15 @@
+{
+  "build": "wsc7-59f728",
+  "stack": [
+    "java",
+    "typescript",
+    "javascript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 541,
+  "rev": "fkpz-7d59"
+}
